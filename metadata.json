@@ -1,0 +1,5 @@
+{
+  "name": "FoodieFlow - Food Delivery & Merchant Platform",
+  "description": "A comprehensive food delivery application featuring buyer discovery, store menus, checkout, live order tracking, and a merchant dashboard.",
+  "requestFramePermissions": ["geolocation"]
+}
